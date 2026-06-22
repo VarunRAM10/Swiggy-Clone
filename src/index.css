@@ -1,0 +1,6 @@
+@import '@flaticon/flaticon-uicons/css/all/all.css';
+@import "tailwindcss";
+.fi {
+  font-size: 24px;
+  color: black;
+}
